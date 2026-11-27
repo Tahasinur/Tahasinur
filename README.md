@@ -23,7 +23,7 @@ project executive, 10 minute school — masterbook '26 delivery & qa<br>
 </td>
 <td width="35%" valign="middle" align="center">
 
-<img src="assets/portrait.jpg" width="220" alt="tahasinur rahman">
+<img src="assets/portrait.jpg" width="100%" alt="tahasinur rahman">
 
 </td>
 </tr>
