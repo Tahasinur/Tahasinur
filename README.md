@@ -4,8 +4,18 @@
 
 <h1><samp>tahasinur rahman</samp></h1>
 
-cs student building web apps, hardware, and explainable medical ai.<br>
-<samp>java · python · typescript · react · spring boot · mysql · arduino</samp><br>
+cs student building web apps, hardware, and explainable medical ai.
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
+</p>
+
 <samp><a href="https://linkedin.com/in/tahasinur">linkedin</a> / <a href="mailto:tahasinur2003@gmail.com">email</a> / <a href="https://github.com/Tahasinur?tab=repositories">repositories</a></samp>
 
 <samp>&gt; currently building: <a href="https://github.com/Tahasinur/Finsight">finsight</a> &amp; explainable retinal ai research</samp>
